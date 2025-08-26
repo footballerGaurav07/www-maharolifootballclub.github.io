@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Maharoli Football Club</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    section {
+      padding: 30px;
+      text-align: center;
+    }
+    form {
+      background: white;
+      padding: 20px;
+      max-width: 400px;
+      margin: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: #2c3e50;
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1abc9c;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Maharoli Football Club</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#form">Register</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Welcome to Maharoli Football Club</h2>
+    <p>Official Website: <strong>www.MaharoliFootballclub.github.io</strong></p>
+    <p>We provide professional football coaching, skill development, fitness drills, and tournaments for all age groups.</p>
+  </section>
+
+  <section id="form">
+    <h2>Register for Training</h2>
+    <form>
+      <input type="text" placeholder="Full Name" value="Gaurav Kumar" required>
+      <input type="email" placeholder="Email Address" value="Gk106929@gmail.com" required>
+      <input type="tel" placeholder="Phone Number" value="9782180158" required>
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Maharoli Football Club</p>
+  </footer>
+</body>
+</html>
